@@ -1,0 +1,10 @@
+{
+    "Author": "Sansflaire",
+    "Name": "Customize+ Helper",
+    "InternalName": "CustomizePlusHelper",
+    "Punchline": "Extended utilities and automation for Customize+.",
+    "Description": "Connects to Customize+ via IPC to provide additional profile management features, automation, and bonus functionality beyond what Customize+ offers natively.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 14,
+    "Tags": ["customize+", "profiles", "utility", "appearance"]
+}
